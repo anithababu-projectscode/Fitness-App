@@ -1,0 +1,30 @@
+.footer {
+    background-color: #222;
+    color: #ccc;
+  }
+  
+  .footer a:hover {
+    color: #28a745; /* Bootstrap success color */
+    text-decoration: underline;
+  }
+  
+  .footer h5 {
+    color: #28a745;
+  }
+  
+  .footer p {
+    font-size: 14px;
+  }
+  
+  .footer a {
+    transition: color 0.3s;
+  }
+  
+  .footer .social-icons a {
+    font-size: 18px;
+  }
+  
+  .footer .social-icons a:hover {
+    color: #28a745;
+  }
+  

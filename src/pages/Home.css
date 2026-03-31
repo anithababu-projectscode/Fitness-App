@@ -1,0 +1,13 @@
+/* HomePage.css */
+.service-icon {
+    font-size: 40px;
+}
+
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}

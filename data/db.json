@@ -1,0 +1,922 @@
+{
+  "services": [
+    {
+      "id": "1",
+      "title": "Personal Training",
+      "description": "One-on-one sessions to achieve your goals."
+    },
+    {
+      "id": "2",
+      "title": "Group Classes",
+      "description": "Stay motivated with others."
+    },
+    {
+      "id": "3",
+      "title": "Nutrition Plans",
+      "description": "Custom meal plans for your body type."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "1",
+      "name": "John Doe",
+      "feedback": "Great experience, highly recommend!"
+    },
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "feedback": "Amazing trainers and facilities!"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "de1c",
+      "name": "anitha",
+      "email": "anitha@gmail.com",
+      "message": "hlo i want to reduce my weight"
+    },
+    {
+      "id": "d5f6",
+      "name": "veena",
+      "email": "veena@gmail.com",
+      "message": "super experience"
+    },
+    {
+      "id": "c9e4",
+      "name": "ramu",
+      "email": "ramu@gmail.com",
+      "message": "nice"
+    },
+    {
+      "id": "6008",
+      "name": "murali",
+      "email": "murali@gmail.com",
+      "message": "Hii"
+    }
+  ],
+  "Register": [
+    {
+      "id": "8d5f",
+      "username": "shiva",
+      "email": "shiva@gmail.com",
+      "password": "shiva12345"
+    },
+    {
+      "id": "d461",
+      "username": "ram",
+      "email": "ram@gmail.com",
+      "password": "ram@123"
+    },
+    {
+      "id": "1e9a",
+      "username": "varun",
+      "email": "varun@gmail.com",
+      "password": "varun123"
+    },
+    {
+      "id": "d243",
+      "username": "veena",
+      "email": "veena@gmail.com",
+      "password": "veena123"
+    },
+    {
+      "id": "5469",
+      "username": "kumari",
+      "email": "kumar@gmail.com",
+      "password": "kumari123"
+    },
+    {
+      "id": "510b",
+      "username": "ravi",
+      "email": "ravi@gmail.com",
+      "password": "ravi123"
+    },
+    {
+      "id": "d8e9",
+      "username": "meera",
+      "email": "meera@gmail.com",
+      "password": "meera123"
+    },
+    {
+      "id": "c5f8",
+      "username": "ranga",
+      "email": "ranga@gmail.com",
+      "password": "ranga123"
+    },
+    {
+      "id": "e38a",
+      "username": "pavi",
+      "email": "pavi@gmail.com",
+      "password": "pavi123"
+    },
+    {
+      "id": "9887",
+      "username": "tharun",
+      "email": "tharun@gmail.com",
+      "password": "tharun123"
+    },
+    {
+      "id": "f592",
+      "username": "arun",
+      "email": "arun@gmail.com",
+      "password": "arun123"
+    },
+    {
+      "id": "1195",
+      "username": "renu",
+      "email": "renu@gmail.com",
+      "password": "renu2020"
+    },
+    {
+      "id": "89fe",
+      "username": "deepa",
+      "email": "deepa@gmail.com",
+      "password": "deepa123"
+    },
+    {
+      "id": "752a",
+      "username": "kopika",
+      "email": "kopika@gmail.com",
+      "password": "2020"
+    },
+    {
+      "id": "8e49",
+      "username": "linka",
+      "email": "linka@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "b853",
+      "username": "lio",
+      "email": "lio@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "1304",
+      "username": "kanna",
+      "email": "kanna@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "07cd",
+      "username": "velu",
+      "email": "velu@gmail.com",
+      "password": "velu123"
+    },
+    {
+      "id": "b83d",
+      "username": "lava",
+      "email": "lava@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "43e1",
+      "username": "rami",
+      "email": "rami@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "b64f",
+      "username": "kiri",
+      "email": "kiri@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "71f2",
+      "username": "sara",
+      "email": "sara@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": "f946",
+      "name": "sara",
+      "email": "sara@gmail.com",
+      "phonenumber": "9090909090",
+      "address": "raj street",
+      "password": "sara123"
+    },
+    {
+      "id": "fbc9",
+      "name": "",
+      "email": "sara@gmail.com",
+      "phonenumber": "",
+      "address": "",
+      "password": ""
+    },
+    {
+      "id": "1210",
+      "username": "kani",
+      "email": "kani@gmail.com",
+      "password": "123"
+    }
+  ],
+  "personal": [
+    {
+      "id": "1",
+      "title": "Beginner Trainer",
+      "level": "Beginner",
+      "duration": "1 Month",
+      "description": "Basic full-body training for beginners.",
+      "image": "/assets/one.jpg",
+      "fullDetails": "A complete beginner’s training plan with warmups, workout routines, cool-down, and weekly schedule.",
+      "workoutPlan": [
+        {
+          "phase": "Warm-up",
+          "items": [
+            "5 min brisk walk",
+            "Dynamic stretches (leg swings, arm circles)"
+          ]
+        },
+        {
+          "phase": "Main",
+          "items": [
+            "Bodyweight squats - 3x10",
+            "Push-ups (knee if needed) - 3x8",
+            "Plank - 3 x 30s"
+          ]
+        },
+        {
+          "phase": "Cooldown",
+          "items": [
+            "Light stretching 5 min",
+            "Deep breathing 2 min"
+          ]
+        }
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/UItWltVZZmE"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Intermediate Trainer",
+      "level": "Intermediate",
+      "duration": "1 Month",
+      "description": "Build muscle and endurance.",
+      "image": "/assets/two.jpg",
+      "fullDetails": "Intermediate plan including split workouts, strength training progression, and cardio sessions.",
+      "workoutPlan": [
+        {
+          "phase": "Warm-up",
+          "items": [
+            "10 min light jog",
+            "Mobility drills"
+          ]
+        },
+        {
+          "phase": "Main",
+          "items": [
+            "Barbell back squat - 4x6",
+            "Bench press - 4x6",
+            "Bent-over row - 4x8"
+          ]
+        },
+        {
+          "phase": "Accessory",
+          "items": [
+            "Single-leg Romanian deadlift - 3x8",
+            "Core circuit 3 rounds"
+          ]
+        },
+        {
+          "phase": "Cooldown",
+          "items": [
+            "Stretching 10 min"
+          ]
+        }
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/1f8yoFFdkcY"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Advanced Trainer",
+      "level": "Advanced",
+      "duration": "1 Month",
+      "description": "High intensity workouts for advanced members.",
+      "image": "/assets/three.avif",
+      "fullDetails": "Advanced-level training includes HIIT, performance testing, advanced lifts, and tailored nutrition advice.",
+      "workoutPlan": [
+        {
+          "phase": "Warm-up",
+          "items": [
+            "Dynamic mobility 10 min",
+            "Activation drills"
+          ]
+        },
+        {
+          "phase": "Main",
+          "items": [
+            "Deadlift - 5x5",
+            "Weighted pull-ups - 5x5",
+            "Olympic lifts or power work"
+          ]
+        },
+        {
+          "phase": "HIIT",
+          "items": [
+            "10 rounds: 30s sprint / 60s rest"
+          ]
+        },
+        {
+          "phase": "Cooldown",
+          "items": [
+            "Foam rolling 10 min",
+            "Stretching"
+          ]
+        }
+      ],
+      "videos": [
+        "https://www.youtube.com/embed/2pLT-olgUJs",
+        "https://www.youtube.com/embed/UBMk30rjy0o"
+      ]
+    },
+    {
+      "id": "cb50",
+      "title": "Yoga Trainer",
+      "level": "advanced",
+      "description": "to improve our mindset peace",
+      "image": "https://img.lovepik.com/free-png/20210924/lovepik-yoga-cartoon-illustration-png-image_401337799_wh1200.png",
+      "fullDetails": "join the course",
+      "workoutPlan": [],
+      "videos": [
+        "https://youtu.be/C2RAjUEAoLI?si=ABEExN4-OjQQzAWM"
+      ]
+    },
+    {
+      "id": "69d2",
+      "title": "gym trainer",
+      "level": "expert",
+      "description": "get a kick",
+      "image": "https://img.freepik.com/free-photo/fit-cartoon-character-training_23-2151148966.jpg?semt=ais_hybrid&w=740&q=80",
+      "fullDetails": "",
+      "workoutPlan": [],
+      "videos": []
+    },
+    {
+      "id": "4be5",
+      "title": "advanced traniner new",
+      "level": "high ",
+      "description": "",
+      "image": "https://duws858oznvmq.cloudfront.net/Yoga_Instructor_Job_Description_dd0c3dd8df.webp",
+      "fullDetails": "",
+      "workoutPlan": [],
+      "videos": []
+    },
+    {
+      "id": "2763",
+      "title": "yoga base trainer",
+      "level": "advanced",
+      "description": "",
+      "image": "https://t3.ftcdn.net/jpg/14/08/91/80/360_F_1408918029_NUmXP21RoqscCA49lqxRAXgDHj9iwZUT.jpg",
+      "fullDetails": "",
+      "workoutPlan": [],
+      "videos": []
+    },
+    {
+      "id": "26b7",
+      "title": "gym trainer",
+      "level": "base",
+      "description": "",
+      "image": "https://t3.ftcdn.net/jpg/14/23/27/12/360_F_1423271254_uizWUNJLebVrUliTTVEAifOa7n7qGBGB.jpg",
+      "fullDetails": "",
+      "workoutPlan": [],
+      "videos": []
+    }
+  ],
+  "bookings": [
+    {
+      "id": "eb8c",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "ravi",
+      "userEmail": "ravi@gmail.com",
+      "date": "2025-12-06",
+      "time": "19:26"
+    },
+    {
+      "id": "6765",
+      "trainerId": "1",
+      "trainerName": "Beginner Trainer",
+      "userName": "ram",
+      "userEmail": "ram@gmail.com",
+      "date": "2025-12-01",
+      "time": "11:16"
+    },
+    {
+      "id": "7558",
+      "trainerId": "1",
+      "trainerName": "Beginner Trainer",
+      "userName": null,
+      "date": "2025-11-29T04:48:56.881Z"
+    },
+    {
+      "id": "bd75",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "ram",
+      "userEmail": "ram@gmail.com",
+      "date": "2025-12-05",
+      "time": "14:20"
+    },
+    {
+      "id": "aa0c",
+      "trainerId": "1",
+      "trainerName": "Beginner Trainer",
+      "userName": "ram",
+      "userEmail": "ram@gmail.com",
+      "date": "2025-12-05",
+      "time": "13:22"
+    },
+    {
+      "id": "200a",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "veena",
+      "userEmail": "veena@gmail.com",
+      "date": "2025-12-05",
+      "time": "16:32"
+    },
+    {
+      "id": "246f",
+      "trainerId": "3",
+      "trainerName": "Advanced Trainer",
+      "userName": "veena",
+      "userEmail": "veena@gmail.com",
+      "date": "2025-12-01",
+      "time": "14:36"
+    },
+    {
+      "id": "0b2d",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "veena",
+      "userEmail": "veena@gmail.com",
+      "date": "2025-12-05",
+      "time": "17:35"
+    },
+    {
+      "id": "0b5d",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "veena",
+      "userEmail": "veena@gmail.com",
+      "date": "2025-12-05",
+      "time": "15:40"
+    },
+    {
+      "id": "52a8",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "varun",
+      "userEmail": "varun@gmail.com",
+      "date": "2025-12-05",
+      "time": "16:46"
+    },
+    {
+      "id": "f950",
+      "trainerId": "3",
+      "trainerName": "Advanced Trainer",
+      "userName": "varun",
+      "userEmail": "varun@gmail.com",
+      "date": "2025-11-25",
+      "time": "14:46"
+    },
+    {
+      "id": "75c1",
+      "trainerId": "1",
+      "trainerName": "Beginner Trainer",
+      "userName": "varun",
+      "userEmail": "varun@gmail.com",
+      "date": "2025-12-09",
+      "time": "17:49"
+    },
+    {
+      "id": "9c60",
+      "trainerId": "3",
+      "trainerName": "Advanced Trainer",
+      "userName": "varun",
+      "userEmail": "varun@gmail.com",
+      "date": "2025-12-02",
+      "time": "15:53"
+    },
+    {
+      "id": "b394",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "meera",
+      "userEmail": "meera@gmail.com",
+      "date": "2025-12-09",
+      "time": "18:36"
+    },
+    {
+      "id": "c376",
+      "trainerId": "3",
+      "trainerName": "Advanced Trainer",
+      "userName": "meera",
+      "userEmail": "meera@gmail.com",
+      "date": "2025-12-06",
+      "time": "19:41"
+    },
+    {
+      "id": "dcf2",
+      "trainerId": "3",
+      "trainerName": "Advanced Trainer",
+      "userName": "ranga",
+      "userEmail": "ranga@gmail.com",
+      "date": "2025-12-04",
+      "time": "17:44"
+    },
+    {
+      "id": "599a",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "tharun",
+      "userEmail": "tharun@gmail.com",
+      "date": "2025-12-18",
+      "time": "14:33"
+    },
+    {
+      "id": "eb59",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "arun",
+      "userEmail": "arun@gmail.com",
+      "date": "2025-12-24",
+      "time": "14:40"
+    },
+    {
+      "id": "1d03",
+      "trainerId": "1",
+      "trainerName": "Beginner Trainer",
+      "userName": "deepa",
+      "userEmail": "deepa@gmail.com",
+      "date": "2025-12-26",
+      "time": "03:33"
+    },
+    {
+      "id": "ab59",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "deepa",
+      "userEmail": "deepa@gmail.com",
+      "date": "2025-12-24",
+      "time": "11:43"
+    },
+    {
+      "id": "88d0",
+      "trainerId": "3",
+      "trainerName": "Advanced Trainer",
+      "userName": "deepa",
+      "userEmail": "deepa@gmail.com",
+      "date": "2025-12-20",
+      "time": "00:47"
+    },
+    {
+      "id": "3f1e",
+      "trainerId": "3",
+      "trainerName": "Advanced Trainer",
+      "userName": "deepa",
+      "userEmail": "deepa@gmail.com",
+      "date": "2025-12-20",
+      "time": "00:47"
+    },
+    {
+      "id": "f745",
+      "trainerId": "1",
+      "trainerName": "Beginner Trainer",
+      "userName": "linka",
+      "userEmail": "linka@gmail.com",
+      "date": "2025-12-27",
+      "time": "01:58"
+    },
+    {
+      "id": "ec01",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "kanna",
+      "userEmail": "kanna@gmail.com",
+      "date": "2025-12-25",
+      "time": "10:14"
+    },
+    {
+      "id": "3436",
+      "trainerId": "2",
+      "trainerName": "Intermediate Trainer",
+      "userName": "velu",
+      "userEmail": "velu@gmail.com",
+      "date": "2025-12-25",
+      "time": "10:38"
+    },
+    {
+      "id": "2eda",
+      "trainerId": "3",
+      "trainerName": "Advanced Trainer",
+      "userName": "lava",
+      "userEmail": "lava@gmail.com",
+      "date": "2025-12-30",
+      "time": "03:38"
+    },
+    {
+      "id": "677c",
+      "trainerId": "3",
+      "trainerName": "Advanced Trainer",
+      "userName": "rami",
+      "userEmail": "rami@gmail.com",
+      "date": "2026-01-08",
+      "time": "01:54"
+    },
+    {
+      "id": "3a91",
+      "trainerId": "1",
+      "trainerName": "Beginner Trainer",
+      "userName": "kiri",
+      "userEmail": "kiri@gmail.com",
+      "date": "2025-12-31",
+      "time": "15:08"
+    },
+    {
+      "id": "7bc8",
+      "trainerId": "69d2",
+      "trainerName": "gym trainer",
+      "userName": "sara",
+      "userEmail": "sara@gmail.com",
+      "date": "2026-01-02",
+      "time": "14:44"
+    },
+    {
+      "id": "db8b",
+      "trainerId": "69d2",
+      "trainerName": "gym trainer",
+      "userName": "kani",
+      "userEmail": "kani@gmail.com",
+      "date": "2026-01-13",
+      "time": "10:47"
+    },
+    {
+      "id": "3b71",
+      "trainerId": "69d2",
+      "trainerName": "gym trainer",
+      "userName": "kani",
+      "userEmail": "kani@gmail.com",
+      "date": "2026-01-13",
+      "time": "10:47"
+    }
+  ],
+  "dietPlans": [
+    {
+      "id": "beginner",
+      "level": "Beginner",
+      "description": "Simple 3-meal daily plan for new exercisers.",
+      "meals": [
+        {
+          "name": "Breakfast",
+          "items": [
+            "Oats with banana",
+            "2 boiled eggs"
+          ]
+        },
+        {
+          "name": "Lunch",
+          "items": [
+            "Grilled chicken, salad, brown rice"
+          ]
+        },
+        {
+          "name": "Dinner",
+          "items": [
+            "Steamed veggies, paneer/tofu"
+          ]
+        }
+      ],
+      "notes": "Focus on protein and moderate carbs."
+    },
+    {
+      "id": "intermediate",
+      "level": "Intermediate",
+      "description": "Higher protein, performance-focused meals.",
+      "meals": [],
+      "notes": "Slight caloric surplus on training days."
+    },
+    {
+      "id": "advanced",
+      "level": "Advanced",
+      "description": "Split nutrition with macros and carb timing.",
+      "meals": [],
+      "notes": "Consider supplementing with whey."
+    }
+  ],
+  "workoutPlans": [
+    {
+      "id": "beginner-week-1",
+      "level": "Beginner",
+      "title": "Week 1 - Full Body",
+      "sessions": [
+        {
+          "day": "Mon",
+          "items": [
+            "Bodyweight squats 3x10",
+            "Push-ups 3x8",
+            "Plank 3x30s"
+          ]
+        },
+        {
+          "day": "Wed",
+          "items": [
+            "Lunges 3x10",
+            "Dumbbell rows 3x10",
+            "Hip bridges 3x12"
+          ]
+        },
+        {
+          "day": "Fri",
+          "items": [
+            "Light jog 20 min",
+            "Core circuit 3 rounds"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "intermediate-week-1",
+      "level": "Intermediate",
+      "title": "Week 1 - Strength + Hypertrophy",
+      "sessions": [
+        {
+          "day": "Mon",
+          "items": [
+            "Barbell back squat 4x6",
+            "Bench press 4x6",
+            "Bent-over row 4x8"
+          ]
+        },
+        {
+          "day": "Wed",
+          "items": [
+            "Single-leg Romanian deadlift 3x8",
+            "Core circuit 3 rounds"
+          ]
+        },
+        {
+          "day": "Fri",
+          "items": [
+            "Mobility drills 10 min",
+            "Light cardio 20 min"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-week-1",
+      "level": "Advanced",
+      "title": "Week 1 - HIIT + Strength",
+      "sessions": [
+        {
+          "day": "Mon",
+          "items": [
+            "Deadlift 5x5",
+            "Weighted pull-ups 5x5",
+            "Plank 3x1min"
+          ]
+        },
+        {
+          "day": "Wed",
+          "items": [
+            "HIIT 20 min",
+            "Bench press 4x6",
+            "Lunges 3x12"
+          ]
+        },
+        {
+          "day": "Fri",
+          "items": [
+            "Squat 5x5",
+            "Core circuit 3 rounds",
+            "Stretching 10 min"
+          ]
+        }
+      ]
+    }
+  ],
+  "progress": [
+    {
+      "id": "1",
+      "userId": "8d5f",
+      "date": "2025-11-01",
+      "weight": 78,
+      "workoutMinutes": 45
+    },
+    {
+      "id": "32a9",
+      "userId": "d461",
+      "date": "2025-11-29",
+      "weight": 56,
+      "workoutMinutes": 8
+    },
+    {
+      "id": "6efe",
+      "userId": "d243",
+      "date": "2025-11-29",
+      "weight": 57,
+      "workoutMinutes": 30
+    },
+    {
+      "id": "920b",
+      "userId": "1e9a",
+      "date": "2025-11-29",
+      "weight": 78,
+      "workoutMinutes": 60
+    },
+    {
+      "id": "1268",
+      "userId": "1e9a",
+      "date": "2025-11-29",
+      "weight": 76,
+      "workoutMinutes": null
+    },
+    {
+      "id": "0584",
+      "userId": "1e9a",
+      "date": "2025-11-29",
+      "weight": 67,
+      "workoutMinutes": null
+    },
+    {
+      "id": "6686",
+      "userId": "8d5f",
+      "date": "2025-11-29",
+      "weight": 67,
+      "workoutMinutes": null
+    },
+    {
+      "id": "8f5c",
+      "userId": "c5f8",
+      "date": "2025-11-29",
+      "weight": 6.7,
+      "workoutMinutes": 60
+    }
+  ],
+  "chats": [
+    {
+      "id": "1b99",
+      "trainerId": "1",
+      "userEmail": "kiri@gmail.com",
+      "messages": [
+        {
+          "sender": "user",
+          "text": "gjh",
+          "timestamp": "2025-12-20T09:05:47.586Z"
+        },
+        {
+          "sender": "user",
+          "text": "hloo",
+          "timestamp": "2025-12-20T09:05:59.186Z"
+        },
+        {
+          "sender": "user",
+          "text": "fff",
+          "timestamp": "2025-12-20T09:37:27.594Z"
+        },
+        {
+          "sender": "trainer",
+          "text": "Thanks for your message 👍 I will guide you shortly!",
+          "timestamp": "2025-12-20T09:37:29.605Z"
+        },
+        {
+          "sender": "user",
+          "text": "ok",
+          "timestamp": "2025-12-20T09:37:37.394Z"
+        },
+        {
+          "sender": "trainer",
+          "text": "Thanks for your message 👍 I will guide you shortly!",
+          "timestamp": "2025-12-20T09:37:39.423Z"
+        }
+      ]
+    },
+    {
+      "id": "064a",
+      "userEmail": "sara@gmail.com",
+      "trainerId": "3",
+      "messages": [
+        {
+          "sender": "user",
+          "text": "hlo",
+          "timestamp": "2025-12-29T07:12:39.070Z"
+        },
+        {
+          "sender": "trainer",
+          "text": "Thanks for your message 👍 I will guide you shortly!",
+          "timestamp": "2025-12-29T07:12:41.093Z"
+        }
+      ]
+    },
+    {
+      "id": "93a2",
+      "userEmail": "sara@gmail.com",
+      "trainerId": "3",
+      "messages": []
+    }
+  ]
+}

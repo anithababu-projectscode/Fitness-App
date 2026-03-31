@@ -1,0 +1,37 @@
+.hero-section {
+    background-image: url("https://source.unsplash.com/1600x600/?fitness,gym");
+    background-size: cover;
+    background-position: center;
+    min-height: 300px;
+    padding: 60px 0;
+  }
+  
+  .hero-section h1 {
+    font-weight: bold;
+  }
+  
+  .hero-section p {
+    font-size: 18px;
+  }
+  
+  .icon {
+    margin-bottom: 10px;
+  }
+  
+  img.rounded-circle {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    transition: transform 0.3s;
+  }
+  
+  img.rounded-circle:hover {
+    transform: scale(1.1);
+  }
+
+  .display-4{
+    color: rgb(7, 88, 0);
+  }
+  .lead{
+    color: rgb(2, 73, 2);
+  }
