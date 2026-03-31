@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Fitness-App/static/css/main.6bd96238.css",
+    "main.js": "/Fitness-App/static/js/main.6f9402a9.js",
+    "index.html": "/Fitness-App/index.html",
+    "main.6bd96238.css.map": "/Fitness-App/static/css/main.6bd96238.css.map",
+    "main.6f9402a9.js.map": "/Fitness-App/static/js/main.6f9402a9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6bd96238.css",
+    "static/js/main.6f9402a9.js"
+  ]
+}
